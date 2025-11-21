@@ -1,0 +1,16 @@
+{
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  },
+  "name": "sudoku_solver",
+  "version": "1.0.0",
+  "description": "",
+  "main": "solver.ts",
+  "scripts": {
+    "start": "tsc && node dist/solver.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
